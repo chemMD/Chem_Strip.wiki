@@ -1,2 +1,2 @@
-Welcome to the Chem_Strip wiki!
+# Chem_Strip Project
 
