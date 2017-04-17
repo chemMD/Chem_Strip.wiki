@@ -1,2 +1,0 @@
-## Chem_Strip Project
-
