@@ -1,2 +1,2 @@
-# Chem_Strip Project
+## Chem_Strip Project
 
