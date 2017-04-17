@@ -1,1 +1,7 @@
-Welcome to the Chem_Strip wiki!
+## Introduction
+
+## Stripping Residues
+
+## Radial Distribution Calculation
+
+## References 
