@@ -1,5 +1,5 @@
 ## Molecular Dynamics in Biomolecular Modeling
-    Molecular dynamics is a computer simulation method used for various types of systems. In brief, molecular dynamics
+Molecular dynamics is a computer simulation method used for various types of systems. In brief, molecular dynamics
 computes the positions of atoms and the changes in those positions over time. The focus in the Chem_Strip project
 development is to create a program that edits and evaluates files commonly used in molecular dynamics for biomolecular
 modeling. There are two types of files that this program can process so far: Protein Data Base (pdb) files and Molecular
