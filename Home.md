@@ -1,7 +1,7 @@
-## Introduction
+## [[Introduction|Introduction]]
 
-## Stripping Residues
+## [[Stripping Residues|Stripping Residues]]
 
-## Radial Distribution Calculation
+## [[Radial Distribution Calculation|Radial Distribution Calculation]]
 
-## References 
+## [[User Instructions|User Instructions]]
