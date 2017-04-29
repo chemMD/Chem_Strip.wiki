@@ -6,4 +6,6 @@ Chem_Strip program: removing unnecessary atoms from MDCRD files and their corres
 ## Stripping PDB and MDCRD files
 This program allows those who employ molecular dynamics in their research to remove any unwanted residues from their PDB and MDCRD files. This inherently shrinks the size of these files, making them more portable and easier to analyze. The user can also specify any residues it wants to use for radial distribution calculations.(Currently, this part of the program is not functional and is not included in the Github repository.) Images of a visualized PDB file and a stripped PDB file are shown below.
 
-[[images/water\ box.jpg]]
+[[/origin/master/images/example.png]]
+
+![](/images/example.png)
