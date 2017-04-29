@@ -8,3 +8,5 @@ This program allows those who employ molecular dynamics in their research to rem
 
 [[example.png]] [[out.png]] 
 
+The same is conducted for the MDCRD files but for multiple time steps.
+
