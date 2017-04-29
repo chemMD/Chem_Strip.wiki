@@ -7,3 +7,5 @@ Dynamics Coordinate (mdcrd) files. The pdb files list the atoms and their proper
 The mdcrd files list the coordinates of each atom in the same order as the pdb file for every time step in sequential order.
 
 ![](http://archive.ambermd.org/201108/att-0656/2.gif)
+
+_Photo Credit: http://archive.ambermd.org/201108/att-0656/2.gif_
