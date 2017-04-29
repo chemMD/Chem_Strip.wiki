@@ -26,7 +26,7 @@ The _out.mdcrd_ is the name the user wants for the stripped MDCRD file. It can b
 
 For this program, both the PDB file and the MDCRD file must be in their standard formats.
 
-The _WAT_ in this example is the name of the residue that is to be stripped from the PDB and MDCRD files. If the specified residue isn't present within the PDB or MDCRD the program will produce unchanged outputs.
+The _WAT_ in this example is the name of the residue that is to be stripped from the PDB and MDCRD files. If the specified residue isn't present within the PDB or MDCRD files, the program will produce unchanged outputs.
 
 The _2_ in this example is the number of time steps to be analyzed in the MDCRD file.
 
