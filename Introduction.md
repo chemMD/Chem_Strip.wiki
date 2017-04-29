@@ -5,3 +5,5 @@ development is to create a program that edits and evaluates files commonly used 
 modeling. There are two types of files that this program can process so far: Protein Data Base (pdb) files and Molecular
 Dynamics Coordinate (mdcrd) files. The pdb files list the atoms and their properties of a system that is to be evaluated.
 The mdcrd files list the coordinates of each atom in the same order as the pdb file for every time step in sequential order.
+
+![](http://archive.ambermd.org/201108/att-0656/2.gif)
